@@ -1,3 +1,5 @@
+#Use for any large data sets or larger files that you don't necessarily want to be saved to git every time
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
